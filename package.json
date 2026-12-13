@@ -41,7 +41,7 @@
     "knip": "^6.29.0",
     "lint-staged": "^17.2.0",
     "prettier": "^3.9.6",
-    "shadcn": "^4.16.0",
+    "shadcn": "^4.24.1",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "vitest": "^4.1.12"
